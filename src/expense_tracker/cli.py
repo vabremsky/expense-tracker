@@ -1,4 +1,4 @@
-from .service import calculate_total_sum
+from .service import calculate_sum
 from .storage import (
     add_new_expense,
     delete_expense_by_id,
@@ -45,13 +45,9 @@ def get_date_from_user() -> str:
 
 
 # TODO
-def show_expenses_sum(
-    expenses: list[dict],
-    category: str | None = None,
-    date_range: tuple[str, str] | None = None,
-) -> None:
+def show_expenses_sum(expenses: list[dict]) -> None:
     """Description"""
-    sum = calculate_total_sum(expenses, category, date_range)
+    sum = calculate_sum(expenses)
     print(f"  Total sum: {sum}")
 
 
