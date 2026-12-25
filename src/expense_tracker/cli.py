@@ -10,6 +10,19 @@ from .storage import (
 )
 
 
+# TODO
+def handle_show_expenses() -> None:
+    """Description"""
+    try:
+        expenses = get_all_expenses()
+    except DataFileError as e:
+        print(f"   {e}")
+        print("   Try to restore it from backup.\n")
+        return
+
+    show_expenses(expenses)
+
+
 def show_expenses(expenses: list[dict], limit: int | None = None) -> None:
     """Show expenses, optionally limited to the most recent records.
     Args:
