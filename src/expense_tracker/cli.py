@@ -10,9 +10,8 @@ from .storage import (
 )
 
 
-# TODO
 def show_expenses(expenses: list[dict], limit: int | None = None) -> None:
-    """Show the last 10 records if there are 10 or more, otherwise show all.
+    """Show expenses, optionally limited to the most recent records.
     Args:
         expenses: List of expense dictionaries to display.
         limit: Maximum number of recent records to show. Show all if None.
@@ -30,7 +29,7 @@ def show_expenses(expenses: list[dict], limit: int | None = None) -> None:
             print(f"   Expense id: {expense['id']}")
             print(f"   Expense category: {expense['category']}")
             print(f"   Expense title: {expense['title']}")
-            print(f"   Expense amout: {expense['amount']}")
+            print(f"   Expense amonut: {expense['amount']}")
             print(f"   Expense comment: {expense['comment']}")
             print()
 
