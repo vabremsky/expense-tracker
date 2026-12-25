@@ -1,5 +1,6 @@
 from .service import calculate_sum
 from .storage import (
+    DataFileError,
     add_new_expense,
     delete_expense_by_id,
     get_all_expenses,
@@ -10,8 +11,28 @@ from .storage import (
 
 
 # TODO
-def show_expenses(args) -> None:
-    """Description"""
+def show_expenses(expenses: list[dict], limit: int | None = None) -> None:
+    """Show the last 10 records if there are 10 or more, otherwise show all.
+    Args:
+        expenses: List of expense dictionaries to display.
+        limit: Maximum number of recent records to show. Show all if None.
+    """
+
+    if len(expenses) == 0:
+        print("   You do not have any expenses yet.")
+        print("   Add a new expense.\n")
+        return
+
+        if limit is not None and limit > 0:
+            expenses = expenses[-limit:]
+
+        for expense in expenses:
+            print(f"   Expense id: {expense['id']}")
+            print(f"   Expense category: {expense['category']}")
+            print(f"   Expense title: {expense['title']}")
+            print(f"   Expense amout: {expense['amount']}")
+            print(f"   Expense comment: {expense['comment']}")
+            print()
 
 
 # TODO
