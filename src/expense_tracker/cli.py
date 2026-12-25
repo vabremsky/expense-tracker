@@ -102,22 +102,31 @@ def show_menu() -> None:
 
         match choice:
             case "1":
+                # show all expenses records
                 show_expenses(get_all_expenses())
             case "2":
+                # add new expense
                 add_new_expense(get_expense_info_from_user())
             case "3":
+                # delete expense with a specific id
                 delete_expense_by_id(get_id_to_delete())
             case "4":
+                # show expenses by category
                 show_expenses(search_expenses_by_category(get_category_name()))
             case "5":
+                # show expenses by date
                 show_expenses(search_expenses_by_date(get_date_from_user()))
             case "6":
+                # show expenses by date range
                 show_expenses(search_expenses_by_date_range(get_date_range_from_user()))
             case "7":
+                # show total sum
                 show_expenses_sum(get_all_expenses())
             case "8":
+                # show expenses sum by category
                 show_expenses_sum(search_expenses_by_category(get_category_name()))
             case "9":
+                # show expenses sum by date range
                 show_expenses_sum(
                     search_expenses_by_date_range(get_date_range_from_user())
                 )
@@ -128,5 +137,5 @@ def show_menu() -> None:
 
 
 def main():
-    show_expenses(get_all_expenses())
+    show_expenses(get_all_expenses(), limit=10)
     show_menu()
