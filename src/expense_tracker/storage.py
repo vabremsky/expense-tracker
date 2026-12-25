@@ -1,7 +1,41 @@
+import json
+from pathlib import Path
+
+DATA_FILE = "./data/expenses.json"
+
+
+class DataFileError(Exception):
+    """Raised when reading, writing a data file fails."""
+
+
+# TODO
+def load_data_file(path: Path) -> list[dict]:
+    """Loads expenses list from json file.
+    Args:
+        path: data file path
+    Returns:
+        A list of dictionaries with expenses info.
+    Raises:
+        DataFileError: If reading or writing data file fails.
+    """
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except FileNotFoundError:
+        print("   Data file not found.")
+        return []
+    except json.JSONDecodeError as e:
+        raise DataFileError(
+            f"   File {path} is corrupted: line {e.lineno}, column {e.colno}: {e.msg}."
+        ) from e
+    except OSError as e:
+        raise DataFileError(f"   Failed to read file {path}: {e}.") from e
+
+
 # TODO
 def get_all_expenses() -> list[dict]:
-    """Description"""
-    return []
+    """Return all saved expenses."""
+    return load_data_file(Path(DATA_FILE))
 
 
 # TODO
