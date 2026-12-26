@@ -4,6 +4,7 @@ from .storage import (
     add_new_expense,
     delete_expense_by_id,
     get_all_expenses,
+    restore_data_from_backup,
     search_expenses_by_category,
     search_expenses_by_date,
     search_expenses_by_date_range,
@@ -87,20 +88,23 @@ def show_expenses_sum(expenses: list[dict]) -> None:
 def show_menu() -> None:
     """Displays a menu when the script starts."""
     while True:
-        print("  1. Get all expenses")
-        print("  2. Add new expense")
-        print("  3. Delete expense by id")
-        print("  4. Search expenses by category")
-        print("  5. Search expenses by date")
-        print("  6. Search expenses by date range")
-        print("  7. Calculate total expenses sum")
-        print("  8. Calculate expenses sum by category")
-        print("  9. Calculate expenses sum by date range")
-        print("  0 or 'q' to quit\n")
+        print("  0. Restore data file from backup.")
+        print("  1. Get all expenses.")
+        print("  2. Add new expense.")
+        print("  3. Delete expense by id.")
+        print("  4. Search expenses by category.")
+        print("  5. Search expenses by date.")
+        print("  6. Search expenses by date range.")
+        print("  7. Calculate total expenses sum.")
+        print("  8. Calculate expenses sum by category.")
+        print("  9. Calculate expenses sum by date range.")
+        print("  'q' to quit\n")
 
         choice = input().strip()
 
         match choice:
+            case "0":
+                restore_data_from_backup()
             case "1":
                 show_expenses(get_all_expenses())
             case "2":
@@ -121,7 +125,7 @@ def show_menu() -> None:
                 show_expenses_sum(
                     search_expenses_by_date_range(get_date_range_from_user())
                 )
-            case "0" | "q":
+            case "q":
                 break
             case _:
                 print("\n  Incorrect input.\n")
