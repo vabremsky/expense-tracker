@@ -9,5 +9,5 @@ wheels/
 # Virtual environments
 .venv
 
-./data/expenses.json
+data/expenses.json
 
