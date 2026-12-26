@@ -8,6 +8,10 @@ class DataFileError(Exception):
     """Raised when reading, writing a data file fails."""
 
 
+def restore_data_from_backup():
+    """Description"""
+
+
 # TODO
 def load_data_file(path: Path) -> list[dict]:
     """Loads expenses list from json file.
