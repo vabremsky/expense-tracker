@@ -10,6 +10,7 @@ class DataFileError(Exception):
 
 def restore_data_from_backup():
     """Description"""
+    print("   Choose backup file to restore.\n")
 
 
 # TODO
@@ -28,12 +29,8 @@ def load_data_file(path: Path) -> list[dict]:
     except FileNotFoundError:
         print("   Data file not found.")
         return []
-    except json.JSONDecodeError as e:
-        raise DataFileError(
-            f"   File {path} is corrupted: line {e.lineno}, column {e.colno}: {e.msg}."
-        ) from e
-    except OSError as e:
-        raise DataFileError(f"   Failed to read file {path}: {e}.") from e
+    except (json.JSONDecodeError, OSError) as e:
+        raise DataFileError(f"Failed to read the file {path}: {e}.") from e
 
 
 # TODO
