@@ -39,6 +39,11 @@ def get_all_expenses() -> list[dict]:
     return load_data_file(Path(DATA_FILE))
 
 
+def get_next_id() -> int:
+    """Returns new id for the next expense."""
+    return load_data_file(Path(DATA_FILE))[-1]["id"] + 1
+
+
 # TODO
 def add_new_expense(expense: dict) -> None:
     """Description"""
