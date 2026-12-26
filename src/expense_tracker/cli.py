@@ -12,17 +12,7 @@ from .storage import (
     search_expenses_by_date_range,
 )
 
-# TODO
-# def handle_show_expenses() -> None:
-#     """Description"""
-#     try:
-#         expenses = get_all_expenses()
-#     except DataFileError as e:
-#         print(f"   {e}")
-#         print("   Try to restore it from backup.\n")
-#         return
-
-#     show_expenses(expenses)
+RECENT_RECORDS_LIMIT = 10
 
 
 def show_expenses(expenses: list[dict], limit: int | None = None) -> None:
@@ -37,16 +27,19 @@ def show_expenses(expenses: list[dict], limit: int | None = None) -> None:
         print("   Add a new expense.\n")
         return
 
-        if limit is not None and limit > 0:
-            expenses = expenses[-limit:]
+    # if limit is not None:
+    #     expenses = expenses[-limit:]
 
-        for expense in expenses:
-            print(f"   Expense id: {expense['id']}")
-            print(f"   Expense category: {expense['category']}")
-            print(f"   Expense title: {expense['title']}")
-            print(f"   Expense amonut: {expense['amount']}")
-            print(f"   Expense comment: {expense['comment']}")
-            print()
+    expenses = expenses[-limit:] if limit is not None else expenses[:]
+
+    for expense in expenses:
+        print(f"   Expense id: {expense['id']}")
+        print(f"   Expense category: {expense['category']}")
+        print(f"   Expense title: {expense['title']}")
+        print(f"   Expense amonut: {expense['amount']}")
+        print(f"   Expense date: {expense['date']}")
+        print(f"   Expense comment: {expense['comment']}")
+        print()
 
 
 # TODO
@@ -58,13 +51,11 @@ def get_expense_info_from_user() -> dict:
 # TODO
 def get_id_to_delete() -> int:
     """Prompts the user for the expense id."""
-    return int(input("   Enter expense id to delete: ").strip())
+    id = int(input("   Enter expense id to delete: ").strip())
+    if id < 1:
+        raise ValueError("ID must be an integer greater than or equal to 1.")
 
-
-# TODO
-def get_category_name() -> str:
-    """Prompts the user for the category name."""
-    return ""
+    return id
 
 
 # TODO
@@ -80,6 +71,12 @@ def get_date_from_user() -> str:
 
 
 # TODO
+def get_category_name() -> str:
+    """Prompts the user category name."""
+    return input("   Enter expense category name: ").strip()
+
+
+# TODO
 def show_expenses_sum(expenses: list[dict]) -> None:
     """Description"""
     sum = calculate_sum(expenses)
@@ -90,6 +87,7 @@ def run_menu() -> None:
     """Displays a menu when the script starts."""
 
     while True:
+        print()
         print("  0. Restore data file from backup.")
         print("  1. Get all expenses.")
         print("  2. Add new expense.")
@@ -136,8 +134,9 @@ def run_menu() -> None:
 
         except DataFileError:
             print("   Try to restore file from backup.\n")
-        except ValueError:
-            print("   Incorrect value.\n")
+        except ValueError as e:
+            print("   Incorrect value.")
+            print(f"   {e}\n")
         except KeyboardInterrupt:
             print("   Exiting...\n")
             sys.exit()
@@ -145,7 +144,7 @@ def run_menu() -> None:
 
 def main():
     try:
-        show_expenses(get_all_expenses(), limit=10)
+        show_expenses(get_all_expenses(), limit=RECENT_RECORDS_LIMIT)
     except DataFileError as e:
         print(f"\n   Warning: {e}")
         print("   Try restoring the data file from a backup or fixing the error.\n")
