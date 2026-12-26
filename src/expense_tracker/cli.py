@@ -1,3 +1,5 @@
+import sys
+
 from .service import calculate_sum
 from .storage import (
     DataFileError,
@@ -55,13 +57,13 @@ def get_expense_info_from_user() -> dict:
 
 # TODO
 def get_id_to_delete() -> int:
-    """Description"""
-    return 0
+    """Prompts the user for the expense id."""
+    return int(input("   Enter expense id to delete: ").strip())
 
 
 # TODO
 def get_category_name() -> str:
-    """Description"""
+    """Prompts the user for the category name."""
     return ""
 
 
@@ -100,9 +102,8 @@ def run_menu() -> None:
         print("  9. Calculate expenses sum by date range.")
         print("  'q' to quit\n")
 
-        choice = input().strip()
-
         try:
+            choice = input().strip()
             match choice:
                 case "0":
                     restore_data_from_backup()
@@ -131,14 +132,15 @@ def run_menu() -> None:
                 case "q":
                     break
                 case _:
-                    print("\n  Incorrect input.\n")
+                    print("\n  Invalid menu option.\n")
 
         except DataFileError:
             print("   Try to restore file from backup.\n")
         except ValueError:
-            print("   Incorrect value.")
+            print("   Incorrect value.\n")
         except KeyboardInterrupt:
-            print("   Exit script.")
+            print("   Exiting...\n")
+            sys.exit()
 
 
 def main():
