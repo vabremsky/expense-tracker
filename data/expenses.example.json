@@ -1,3 +1,1602 @@
 [
-   
+  {
+    "id": 1,
+    "category": "Home & Household",
+    "title": "Utilities",
+    "amount": 20850,
+    "date": "2026-01-01",
+    "comment": ""
+  },
+  {
+    "id": 2,
+    "category": "Entertainment",
+    "title": "Concert tickets",
+    "amount": 23300,
+    "date": "2026-01-01",
+    "comment": ""
+  },
+  {
+    "id": 3,
+    "category": "Education",
+    "title": "Online course",
+    "amount": 34300,
+    "date": "2026-01-04",
+    "comment": "Python bootcamp"
+  },
+  {
+    "id": 4,
+    "category": "Health",
+    "title": "Lab tests",
+    "amount": 13200,
+    "date": "2026-01-05",
+    "comment": "Annual check"
+  },
+  {
+    "id": 5,
+    "category": "Groceries",
+    "title": "Magnum Supermarket",
+    "amount": 5100,
+    "date": "2026-01-11",
+    "comment": "Fruits and snacks"
+  },
+  {
+    "id": 6,
+    "category": "Clothing",
+    "title": "Jacket",
+    "amount": 63300,
+    "date": "2026-01-11",
+    "comment": ""
+  },
+  {
+    "id": 7,
+    "category": "Entertainment",
+    "title": "Movie tickets",
+    "amount": 4900,
+    "date": "2026-01-13",
+    "comment": "With popcorn"
+  },
+  {
+    "id": 8,
+    "category": "Groceries",
+    "title": "Magnum Supermarket",
+    "amount": 8800,
+    "date": "2026-01-13",
+    "comment": ""
+  },
+  {
+    "id": 9,
+    "category": "Transport",
+    "title": "Bus pass",
+    "amount": 2800,
+    "date": "2026-01-14",
+    "comment": "Transport card top-up"
+  },
+  {
+    "id": 10,
+    "category": "Clothing",
+    "title": "Socks and accessories",
+    "amount": 2300,
+    "date": "2026-01-16",
+    "comment": ""
+  },
+  {
+    "id": 11,
+    "category": "Transport",
+    "title": "Bus pass",
+    "amount": 2100,
+    "date": "2026-01-17",
+    "comment": ""
+  },
+  {
+    "id": 12,
+    "category": "Subscriptions",
+    "title": "Spotify",
+    "amount": 1450,
+    "date": "2026-01-17",
+    "comment": "Monthly renewal"
+  },
+  {
+    "id": 13,
+    "category": "Education",
+    "title": "Online course",
+    "amount": 29100,
+    "date": "2026-01-22",
+    "comment": "Python bootcamp"
+  },
+  {
+    "id": 14,
+    "category": "Home & Household",
+    "title": "Home internet",
+    "amount": 6750,
+    "date": "2026-01-23",
+    "comment": "Monthly bill"
+  },
+  {
+    "id": 15,
+    "category": "Subscriptions",
+    "title": "Streaming service",
+    "amount": 4250,
+    "date": "2026-01-26",
+    "comment": "Monthly subscription"
+  },
+  {
+    "id": 16,
+    "category": "Education",
+    "title": "Online course",
+    "amount": 25300,
+    "date": "2026-01-26",
+    "comment": "Access renewal"
+  },
+  {
+    "id": 17,
+    "category": "Clothing",
+    "title": "Sneakers",
+    "amount": 37150,
+    "date": "2026-01-26",
+    "comment": "For running"
+  },
+  {
+    "id": 18,
+    "category": "Cafes & Restaurants",
+    "title": "Food delivery",
+    "amount": 6300,
+    "date": "2026-01-27",
+    "comment": "Sushi"
+  },
+  {
+    "id": 19,
+    "category": "Transport",
+    "title": "Bus pass",
+    "amount": 2300,
+    "date": "2026-01-28",
+    "comment": "Transport card top-up"
+  },
+  {
+    "id": 20,
+    "category": "Transport",
+    "title": "Fuel",
+    "amount": 12550,
+    "date": "2026-02-03",
+    "comment": "Highway trip"
+  },
+  {
+    "id": 21,
+    "category": "Health",
+    "title": "Dentist",
+    "amount": 33900,
+    "date": "2026-02-05",
+    "comment": "Checkup"
+  },
+  {
+    "id": 22,
+    "category": "Education",
+    "title": "Bookstore",
+    "amount": 5650,
+    "date": "2026-02-05",
+    "comment": "Fiction novel"
+  },
+  {
+    "id": 23,
+    "category": "Transport",
+    "title": "Bus pass",
+    "amount": 2800,
+    "date": "2026-02-10",
+    "comment": "Monthly pass"
+  },
+  {
+    "id": 24,
+    "category": "Cafes & Restaurants",
+    "title": "Coffee shop",
+    "amount": 1450,
+    "date": "2026-02-11",
+    "comment": ""
+  },
+  {
+    "id": 25,
+    "category": "Home & Household",
+    "title": "Home internet",
+    "amount": 7350,
+    "date": "2026-02-11",
+    "comment": ""
+  },
+  {
+    "id": 26,
+    "category": "Education",
+    "title": "Online course",
+    "amount": 27900,
+    "date": "2026-02-12",
+    "comment": "Access renewal"
+  },
+  {
+    "id": 27,
+    "category": "Health",
+    "title": "Pharmacy",
+    "amount": 6250,
+    "date": "2026-02-13",
+    "comment": "Vitamins"
+  },
+  {
+    "id": 28,
+    "category": "Home & Household",
+    "title": "Utilities",
+    "amount": 13900,
+    "date": "2026-02-14",
+    "comment": "For last month"
+  },
+  {
+    "id": 29,
+    "category": "Health",
+    "title": "Dentist",
+    "amount": 42900,
+    "date": "2026-02-14",
+    "comment": "Checkup"
+  },
+  {
+    "id": 30,
+    "category": "Transport",
+    "title": "Yandex Go",
+    "amount": 1750,
+    "date": "2026-02-17",
+    "comment": "In the rain"
+  },
+  {
+    "id": 31,
+    "category": "Health",
+    "title": "Lab tests",
+    "amount": 12100,
+    "date": "2026-02-17",
+    "comment": "Annual check"
+  },
+  {
+    "id": 32,
+    "category": "Subscriptions",
+    "title": "YouTube Premium",
+    "amount": 2050,
+    "date": "2026-02-17",
+    "comment": ""
+  },
+  {
+    "id": 33,
+    "category": "Home & Household",
+    "title": "Household chemicals",
+    "amount": 3750,
+    "date": "2026-02-19",
+    "comment": "Dish soap and paper towels"
+  },
+  {
+    "id": 34,
+    "category": "Health",
+    "title": "Pharmacy",
+    "amount": 7400,
+    "date": "2026-02-22",
+    "comment": "Cold medicine"
+  },
+  {
+    "id": 35,
+    "category": "Groceries",
+    "title": "SmallMart",
+    "amount": 3550,
+    "date": "2026-02-22",
+    "comment": ""
+  },
+  {
+    "id": 36,
+    "category": "Transport",
+    "title": "City parking",
+    "amount": 1350,
+    "date": "2026-02-24",
+    "comment": ""
+  },
+  {
+    "id": 37,
+    "category": "Subscriptions",
+    "title": "Spotify",
+    "amount": 1600,
+    "date": "2026-02-25",
+    "comment": ""
+  },
+  {
+    "id": 38,
+    "category": "Health",
+    "title": "Gym membership",
+    "amount": 26450,
+    "date": "2026-02-25",
+    "comment": ""
+  },
+  {
+    "id": 39,
+    "category": "Subscriptions",
+    "title": "Spotify",
+    "amount": 1400,
+    "date": "2026-02-27",
+    "comment": ""
+  },
+  {
+    "id": 40,
+    "category": "Education",
+    "title": "Language app",
+    "amount": 4750,
+    "date": "2026-02-27",
+    "comment": "Monthly plan"
+  },
+  {
+    "id": 41,
+    "category": "Clothing",
+    "title": "T-shirt",
+    "amount": 8100,
+    "date": "2026-03-03",
+    "comment": ""
+  },
+  {
+    "id": 42,
+    "category": "Home & Household",
+    "title": "Utilities",
+    "amount": 16350,
+    "date": "2026-03-09",
+    "comment": "Electricity and water"
+  },
+  {
+    "id": 43,
+    "category": "Entertainment",
+    "title": "Video game purchase",
+    "amount": 6600,
+    "date": "2026-03-13",
+    "comment": "Indie game"
+  },
+  {
+    "id": 44,
+    "category": "Groceries",
+    "title": "Magnum Supermarket",
+    "amount": 9250,
+    "date": "2026-03-13",
+    "comment": ""
+  },
+  {
+    "id": 45,
+    "category": "Cafes & Restaurants",
+    "title": "Food delivery",
+    "amount": 8750,
+    "date": "2026-03-15",
+    "comment": ""
+  },
+  {
+    "id": 46,
+    "category": "Clothing",
+    "title": "Jacket",
+    "amount": 51200,
+    "date": "2026-03-17",
+    "comment": "Winter wear"
+  },
+  {
+    "id": 47,
+    "category": "Education",
+    "title": "Online course",
+    "amount": 24800,
+    "date": "2026-03-20",
+    "comment": "Python bootcamp"
+  },
+  {
+    "id": 48,
+    "category": "Clothing",
+    "title": "T-shirt",
+    "amount": 9700,
+    "date": "2026-03-20",
+    "comment": ""
+  },
+  {
+    "id": 49,
+    "category": "Education",
+    "title": "Language app",
+    "amount": 5950,
+    "date": "2026-03-21",
+    "comment": ""
+  },
+  {
+    "id": 50,
+    "category": "Home & Household",
+    "title": "Hardware store",
+    "amount": 13650,
+    "date": "2026-03-21",
+    "comment": ""
+  },
+  {
+    "id": 51,
+    "category": "Home & Household",
+    "title": "Household chemicals",
+    "amount": 5400,
+    "date": "2026-03-22",
+    "comment": "Dish soap and paper towels"
+  },
+  {
+    "id": 52,
+    "category": "Education",
+    "title": "Online course",
+    "amount": 18050,
+    "date": "2026-03-27",
+    "comment": "Python bootcamp"
+  },
+  {
+    "id": 53,
+    "category": "Groceries",
+    "title": "SmallMart",
+    "amount": 5400,
+    "date": "2026-03-28",
+    "comment": ""
+  },
+  {
+    "id": 54,
+    "category": "Transport",
+    "title": "Yandex Go",
+    "amount": 2750,
+    "date": "2026-04-01",
+    "comment": "In the rain"
+  },
+  {
+    "id": 55,
+    "category": "Cafes & Restaurants",
+    "title": "Business lunch",
+    "amount": 3600,
+    "date": "2026-04-02",
+    "comment": ""
+  },
+  {
+    "id": 56,
+    "category": "Home & Household",
+    "title": "Household chemicals",
+    "amount": 7400,
+    "date": "2026-04-05",
+    "comment": ""
+  },
+  {
+    "id": 57,
+    "category": "Cafes & Restaurants",
+    "title": "Coffee shop",
+    "amount": 3150,
+    "date": "2026-04-08",
+    "comment": "Morning coffee"
+  },
+  {
+    "id": 58,
+    "category": "Health",
+    "title": "Dentist",
+    "amount": 22550,
+    "date": "2026-04-09",
+    "comment": "Checkup"
+  },
+  {
+    "id": 59,
+    "category": "Education",
+    "title": "Language app",
+    "amount": 4150,
+    "date": "2026-04-10",
+    "comment": "Monthly plan"
+  },
+  {
+    "id": 60,
+    "category": "Home & Household",
+    "title": "Household chemicals",
+    "amount": 7250,
+    "date": "2026-04-12",
+    "comment": ""
+  },
+  {
+    "id": 61,
+    "category": "Groceries",
+    "title": "SmallMart",
+    "amount": 4050,
+    "date": "2026-04-12",
+    "comment": "Quick stop"
+  },
+  {
+    "id": 62,
+    "category": "Clothing",
+    "title": "Socks and accessories",
+    "amount": 3750,
+    "date": "2026-04-13",
+    "comment": "Basic pack"
+  },
+  {
+    "id": 63,
+    "category": "Subscriptions",
+    "title": "Spotify",
+    "amount": 1250,
+    "date": "2026-04-13",
+    "comment": "Monthly renewal"
+  },
+  {
+    "id": 64,
+    "category": "Health",
+    "title": "Gym membership",
+    "amount": 25900,
+    "date": "2026-04-15",
+    "comment": "Monthly fee"
+  },
+  {
+    "id": 65,
+    "category": "Home & Household",
+    "title": "Hardware store",
+    "amount": 10300,
+    "date": "2026-04-16",
+    "comment": "Light bulbs"
+  },
+  {
+    "id": 66,
+    "category": "Home & Household",
+    "title": "Utilities",
+    "amount": 18050,
+    "date": "2026-04-18",
+    "comment": "Electricity and water"
+  },
+  {
+    "id": 67,
+    "category": "Cafes & Restaurants",
+    "title": "Business lunch",
+    "amount": 2800,
+    "date": "2026-04-20",
+    "comment": ""
+  },
+  {
+    "id": 68,
+    "category": "Clothing",
+    "title": "T-shirt",
+    "amount": 6800,
+    "date": "2026-04-21",
+    "comment": "Cotton"
+  },
+  {
+    "id": 69,
+    "category": "Transport",
+    "title": "Yandex Go",
+    "amount": 1200,
+    "date": "2026-04-22",
+    "comment": ""
+  },
+  {
+    "id": 70,
+    "category": "Education",
+    "title": "Online course",
+    "amount": 24050,
+    "date": "2026-04-23",
+    "comment": "Access renewal"
+  },
+  {
+    "id": 71,
+    "category": "Cafes & Restaurants",
+    "title": "Business lunch",
+    "amount": 2900,
+    "date": "2026-04-24",
+    "comment": "Near office"
+  },
+  {
+    "id": 72,
+    "category": "Entertainment",
+    "title": "Movie tickets",
+    "amount": 5450,
+    "date": "2026-04-25",
+    "comment": ""
+  },
+  {
+    "id": 73,
+    "category": "Cafes & Restaurants",
+    "title": "Dinner out",
+    "amount": 13000,
+    "date": "2026-04-25",
+    "comment": "With friends"
+  },
+  {
+    "id": 74,
+    "category": "Education",
+    "title": "Online course",
+    "amount": 25650,
+    "date": "2026-04-28",
+    "comment": "Access renewal"
+  },
+  {
+    "id": 75,
+    "category": "Health",
+    "title": "Gym membership",
+    "amount": 22400,
+    "date": "2026-04-30",
+    "comment": "Renewal"
+  },
+  {
+    "id": 76,
+    "category": "Subscriptions",
+    "title": "Cloud storage",
+    "amount": 2050,
+    "date": "2026-05-06",
+    "comment": "200 GB renewal"
+  },
+  {
+    "id": 77,
+    "category": "Groceries",
+    "title": "Local market",
+    "amount": 3500,
+    "date": "2026-05-07",
+    "comment": ""
+  },
+  {
+    "id": 78,
+    "category": "Clothing",
+    "title": "Sneakers",
+    "amount": 31150,
+    "date": "2026-05-08",
+    "comment": "Casual wear"
+  },
+  {
+    "id": 79,
+    "category": "Entertainment",
+    "title": "Concert tickets",
+    "amount": 23500,
+    "date": "2026-05-08",
+    "comment": ""
+  },
+  {
+    "id": 80,
+    "category": "Education",
+    "title": "Bookstore",
+    "amount": 4300,
+    "date": "2026-05-08",
+    "comment": ""
+  },
+  {
+    "id": 81,
+    "category": "Education",
+    "title": "Online course",
+    "amount": 27600,
+    "date": "2026-05-11",
+    "comment": "Python bootcamp"
+  },
+  {
+    "id": 82,
+    "category": "Entertainment",
+    "title": "Bowling",
+    "amount": 6750,
+    "date": "2026-05-13",
+    "comment": ""
+  },
+  {
+    "id": 83,
+    "category": "Education",
+    "title": "Bookstore",
+    "amount": 3950,
+    "date": "2026-05-14",
+    "comment": "Technical book"
+  },
+  {
+    "id": 84,
+    "category": "Education",
+    "title": "Bookstore",
+    "amount": 5200,
+    "date": "2026-05-16",
+    "comment": "Technical book"
+  },
+  {
+    "id": 85,
+    "category": "Health",
+    "title": "Lab tests",
+    "amount": 9150,
+    "date": "2026-05-16",
+    "comment": "Annual check"
+  },
+  {
+    "id": 86,
+    "category": "Groceries",
+    "title": "Magnum Supermarket",
+    "amount": 18150,
+    "date": "2026-05-19",
+    "comment": ""
+  },
+  {
+    "id": 87,
+    "category": "Clothing",
+    "title": "Sneakers",
+    "amount": 39100,
+    "date": "2026-05-19",
+    "comment": ""
+  },
+  {
+    "id": 88,
+    "category": "Clothing",
+    "title": "T-shirt",
+    "amount": 7400,
+    "date": "2026-05-19",
+    "comment": ""
+  },
+  {
+    "id": 89,
+    "category": "Subscriptions",
+    "title": "Spotify",
+    "amount": 1750,
+    "date": "2026-05-20",
+    "comment": "Monthly renewal"
+  },
+  {
+    "id": 90,
+    "category": "Cafes & Restaurants",
+    "title": "Business lunch",
+    "amount": 3650,
+    "date": "2026-05-20",
+    "comment": "With colleagues"
+  },
+  {
+    "id": 91,
+    "category": "Groceries",
+    "title": "Magnum Supermarket",
+    "amount": 4050,
+    "date": "2026-05-21",
+    "comment": "Bread, milk, and vegetables"
+  },
+  {
+    "id": 92,
+    "category": "Health",
+    "title": "Lab tests",
+    "amount": 18250,
+    "date": "2026-05-21",
+    "comment": "Annual check"
+  },
+  {
+    "id": 93,
+    "category": "Home & Household",
+    "title": "Household chemicals",
+    "amount": 7200,
+    "date": "2026-05-23",
+    "comment": "Detergent and sponges"
+  },
+  {
+    "id": 94,
+    "category": "Transport",
+    "title": "Bus pass",
+    "amount": 2400,
+    "date": "2026-05-23",
+    "comment": "Monthly pass"
+  },
+  {
+    "id": 95,
+    "category": "Home & Household",
+    "title": "Home internet",
+    "amount": 7050,
+    "date": "2026-05-23",
+    "comment": "Monthly bill"
+  },
+  {
+    "id": 96,
+    "category": "Cafes & Restaurants",
+    "title": "Dinner out",
+    "amount": 8550,
+    "date": "2026-05-28",
+    "comment": "With friends"
+  },
+  {
+    "id": 97,
+    "category": "Clothing",
+    "title": "Jacket",
+    "amount": 25400,
+    "date": "2026-06-02",
+    "comment": "On sale"
+  },
+  {
+    "id": 98,
+    "category": "Health",
+    "title": "Gym membership",
+    "amount": 22950,
+    "date": "2026-06-04",
+    "comment": "Renewal"
+  },
+  {
+    "id": 99,
+    "category": "Transport",
+    "title": "Bus pass",
+    "amount": 2150,
+    "date": "2026-06-05",
+    "comment": ""
+  },
+  {
+    "id": 100,
+    "category": "Home & Household",
+    "title": "Household chemicals",
+    "amount": 5450,
+    "date": "2026-06-08",
+    "comment": ""
+  },
+  {
+    "id": 101,
+    "category": "Groceries",
+    "title": "SmallMart",
+    "amount": 3150,
+    "date": "2026-06-09",
+    "comment": ""
+  },
+  {
+    "id": 102,
+    "category": "Clothing",
+    "title": "T-shirt",
+    "amount": 4750,
+    "date": "2026-06-16",
+    "comment": ""
+  },
+  {
+    "id": 103,
+    "category": "Clothing",
+    "title": "T-shirt",
+    "amount": 4850,
+    "date": "2026-06-20",
+    "comment": "Cotton"
+  },
+  {
+    "id": 104,
+    "category": "Home & Household",
+    "title": "Household chemicals",
+    "amount": 7150,
+    "date": "2026-06-24",
+    "comment": ""
+  },
+  {
+    "id": 105,
+    "category": "Home & Household",
+    "title": "Hardware store",
+    "amount": 12550,
+    "date": "2026-06-26",
+    "comment": ""
+  },
+  {
+    "id": 106,
+    "category": "Health",
+    "title": "Dentist",
+    "amount": 44450,
+    "date": "2026-07-03",
+    "comment": "Checkup"
+  },
+  {
+    "id": 107,
+    "category": "Home & Household",
+    "title": "Hardware store",
+    "amount": 3800,
+    "date": "2026-07-05",
+    "comment": "Light bulbs"
+  },
+  {
+    "id": 108,
+    "category": "Transport",
+    "title": "City parking",
+    "amount": 500,
+    "date": "2026-07-06",
+    "comment": "Downtown"
+  },
+  {
+    "id": 109,
+    "category": "Transport",
+    "title": "Fuel",
+    "amount": 15450,
+    "date": "2026-07-12",
+    "comment": ""
+  },
+  {
+    "id": 110,
+    "category": "Entertainment",
+    "title": "Bowling",
+    "amount": 9900,
+    "date": "2026-07-17",
+    "comment": "Friday night"
+  },
+  {
+    "id": 111,
+    "category": "Transport",
+    "title": "Bus pass",
+    "amount": 2400,
+    "date": "2026-07-19",
+    "comment": "Transport card top-up"
+  },
+  {
+    "id": 112,
+    "category": "Education",
+    "title": "Bookstore",
+    "amount": 10500,
+    "date": "2026-07-24",
+    "comment": ""
+  },
+  {
+    "id": 113,
+    "category": "Clothing",
+    "title": "Jacket",
+    "amount": 56550,
+    "date": "2026-07-25",
+    "comment": "Winter wear"
+  },
+  {
+    "id": 114,
+    "category": "Health",
+    "title": "Lab tests",
+    "amount": 9850,
+    "date": "2026-07-25",
+    "comment": "Annual check"
+  },
+  {
+    "id": 115,
+    "category": "Entertainment",
+    "title": "Video game purchase",
+    "amount": 5050,
+    "date": "2026-07-28",
+    "comment": ""
+  },
+  {
+    "id": 116,
+    "category": "Subscriptions",
+    "title": "Cloud storage",
+    "amount": 1650,
+    "date": "2026-08-02",
+    "comment": ""
+  },
+  {
+    "id": 117,
+    "category": "Subscriptions",
+    "title": "Cloud storage",
+    "amount": 1450,
+    "date": "2026-08-03",
+    "comment": "200 GB renewal"
+  },
+  {
+    "id": 118,
+    "category": "Entertainment",
+    "title": "Movie tickets",
+    "amount": 6500,
+    "date": "2026-08-05",
+    "comment": "With popcorn"
+  },
+  {
+    "id": 119,
+    "category": "Entertainment",
+    "title": "Concert tickets",
+    "amount": 27300,
+    "date": "2026-08-05",
+    "comment": ""
+  },
+  {
+    "id": 120,
+    "category": "Subscriptions",
+    "title": "Spotify",
+    "amount": 1650,
+    "date": "2026-08-05",
+    "comment": ""
+  },
+  {
+    "id": 121,
+    "category": "Clothing",
+    "title": "T-shirt",
+    "amount": 10450,
+    "date": "2026-08-12",
+    "comment": ""
+  },
+  {
+    "id": 122,
+    "category": "Groceries",
+    "title": "Local market",
+    "amount": 4300,
+    "date": "2026-08-12",
+    "comment": "Meat and cheese"
+  },
+  {
+    "id": 123,
+    "category": "Groceries",
+    "title": "Local market",
+    "amount": 4850,
+    "date": "2026-08-13",
+    "comment": "Fresh produce"
+  },
+  {
+    "id": 124,
+    "category": "Entertainment",
+    "title": "Concert tickets",
+    "amount": 15300,
+    "date": "2026-08-15",
+    "comment": ""
+  },
+  {
+    "id": 125,
+    "category": "Education",
+    "title": "Language app",
+    "amount": 5450,
+    "date": "2026-08-15",
+    "comment": ""
+  },
+  {
+    "id": 126,
+    "category": "Groceries",
+    "title": "SmallMart",
+    "amount": 4600,
+    "date": "2026-08-15",
+    "comment": "Drinks and snacks"
+  },
+  {
+    "id": 127,
+    "category": "Health",
+    "title": "Pharmacy",
+    "amount": 3200,
+    "date": "2026-08-18",
+    "comment": "Band-aids and painkiller"
+  },
+  {
+    "id": 128,
+    "category": "Subscriptions",
+    "title": "Cloud storage",
+    "amount": 1400,
+    "date": "2026-08-19",
+    "comment": "1 TB plan"
+  },
+  {
+    "id": 129,
+    "category": "Groceries",
+    "title": "Magnum Supermarket",
+    "amount": 15450,
+    "date": "2026-08-21",
+    "comment": "Fruits and snacks"
+  },
+  {
+    "id": 130,
+    "category": "Health",
+    "title": "Lab tests",
+    "amount": 13350,
+    "date": "2026-08-21",
+    "comment": "Annual check"
+  },
+  {
+    "id": 131,
+    "category": "Subscriptions",
+    "title": "AI Assistant Pro",
+    "amount": 9950,
+    "date": "2026-08-27",
+    "comment": "Monthly plan"
+  },
+  {
+    "id": 132,
+    "category": "Clothing",
+    "title": "T-shirt",
+    "amount": 11350,
+    "date": "2026-08-29",
+    "comment": "Cotton"
+  },
+  {
+    "id": 133,
+    "category": "Subscriptions",
+    "title": "Spotify",
+    "amount": 1800,
+    "date": "2026-08-29",
+    "comment": ""
+  },
+  {
+    "id": 134,
+    "category": "Transport",
+    "title": "Bus pass",
+    "amount": 2250,
+    "date": "2026-08-31",
+    "comment": "Transport card top-up"
+  },
+  {
+    "id": 135,
+    "category": "Entertainment",
+    "title": "Movie tickets",
+    "amount": 3200,
+    "date": "2026-09-01",
+    "comment": "Weekend screening"
+  },
+  {
+    "id": 136,
+    "category": "Education",
+    "title": "Bookstore",
+    "amount": 10800,
+    "date": "2026-09-01",
+    "comment": "Technical book"
+  },
+  {
+    "id": 137,
+    "category": "Groceries",
+    "title": "SmallMart",
+    "amount": 5400,
+    "date": "2026-09-09",
+    "comment": ""
+  },
+  {
+    "id": 138,
+    "category": "Education",
+    "title": "Bookstore",
+    "amount": 5550,
+    "date": "2026-09-09",
+    "comment": ""
+  },
+  {
+    "id": 139,
+    "category": "Home & Household",
+    "title": "Utilities",
+    "amount": 14250,
+    "date": "2026-09-10",
+    "comment": ""
+  },
+  {
+    "id": 140,
+    "category": "Cafes & Restaurants",
+    "title": "Business lunch",
+    "amount": 3250,
+    "date": "2026-09-16",
+    "comment": "With colleagues"
+  },
+  {
+    "id": 141,
+    "category": "Subscriptions",
+    "title": "Spotify",
+    "amount": 1700,
+    "date": "2026-09-30",
+    "comment": "Monthly renewal"
+  },
+  {
+    "id": 142,
+    "category": "Health",
+    "title": "Pharmacy",
+    "amount": 7000,
+    "date": "2026-10-01",
+    "comment": "Vitamins"
+  },
+  {
+    "id": 143,
+    "category": "Subscriptions",
+    "title": "YouTube Premium",
+    "amount": 1700,
+    "date": "2026-10-07",
+    "comment": "Family plan"
+  },
+  {
+    "id": 144,
+    "category": "Clothing",
+    "title": "Sneakers",
+    "amount": 26750,
+    "date": "2026-10-07",
+    "comment": "For running"
+  },
+  {
+    "id": 145,
+    "category": "Clothing",
+    "title": "Jacket",
+    "amount": 60250,
+    "date": "2026-10-07",
+    "comment": ""
+  },
+  {
+    "id": 146,
+    "category": "Entertainment",
+    "title": "Video game purchase",
+    "amount": 14800,
+    "date": "2026-10-09",
+    "comment": ""
+  },
+  {
+    "id": 147,
+    "category": "Cafes & Restaurants",
+    "title": "Business lunch",
+    "amount": 4050,
+    "date": "2026-10-10",
+    "comment": "With colleagues"
+  },
+  {
+    "id": 148,
+    "category": "Subscriptions",
+    "title": "Cloud storage",
+    "amount": 1900,
+    "date": "2026-10-10",
+    "comment": "200 GB renewal"
+  },
+  {
+    "id": 149,
+    "category": "Clothing",
+    "title": "Jacket",
+    "amount": 59700,
+    "date": "2026-10-11",
+    "comment": "On sale"
+  },
+  {
+    "id": 150,
+    "category": "Clothing",
+    "title": "T-shirt",
+    "amount": 7800,
+    "date": "2026-10-11",
+    "comment": ""
+  },
+  {
+    "id": 151,
+    "category": "Groceries",
+    "title": "SmallMart",
+    "amount": 4850,
+    "date": "2026-10-12",
+    "comment": "Drinks and snacks"
+  },
+  {
+    "id": 152,
+    "category": "Entertainment",
+    "title": "Movie tickets",
+    "amount": 3150,
+    "date": "2026-10-15",
+    "comment": "With popcorn"
+  },
+  {
+    "id": 153,
+    "category": "Health",
+    "title": "Gym membership",
+    "amount": 22000,
+    "date": "2026-10-15",
+    "comment": ""
+  },
+  {
+    "id": 154,
+    "category": "Transport",
+    "title": "Yandex Go",
+    "amount": 2700,
+    "date": "2026-10-17",
+    "comment": ""
+  },
+  {
+    "id": 155,
+    "category": "Groceries",
+    "title": "Magnum Supermarket",
+    "amount": 12900,
+    "date": "2026-10-17",
+    "comment": "Weekly groceries"
+  },
+  {
+    "id": 156,
+    "category": "Health",
+    "title": "Gym membership",
+    "amount": 20450,
+    "date": "2026-10-18",
+    "comment": "Renewal"
+  },
+  {
+    "id": 157,
+    "category": "Health",
+    "title": "Lab tests",
+    "amount": 12000,
+    "date": "2026-10-19",
+    "comment": ""
+  },
+  {
+    "id": 158,
+    "category": "Cafes & Restaurants",
+    "title": "Coffee shop",
+    "amount": 3400,
+    "date": "2026-10-20",
+    "comment": "Latte and pastry"
+  },
+  {
+    "id": 159,
+    "category": "Groceries",
+    "title": "Local market",
+    "amount": 4300,
+    "date": "2026-10-24",
+    "comment": "Fresh produce"
+  },
+  {
+    "id": 160,
+    "category": "Health",
+    "title": "Dentist",
+    "amount": 21900,
+    "date": "2026-10-24",
+    "comment": "Cleaning"
+  },
+  {
+    "id": 161,
+    "category": "Subscriptions",
+    "title": "Cloud storage",
+    "amount": 2050,
+    "date": "2026-10-24",
+    "comment": "200 GB renewal"
+  },
+  {
+    "id": 162,
+    "category": "Clothing",
+    "title": "Sneakers",
+    "amount": 32050,
+    "date": "2026-10-25",
+    "comment": ""
+  },
+  {
+    "id": 163,
+    "category": "Subscriptions",
+    "title": "Cloud storage",
+    "amount": 1450,
+    "date": "2026-10-26",
+    "comment": "1 TB plan"
+  },
+  {
+    "id": 164,
+    "category": "Home & Household",
+    "title": "Home internet",
+    "amount": 6150,
+    "date": "2026-10-29",
+    "comment": "Home Wi-Fi"
+  },
+  {
+    "id": 165,
+    "category": "Groceries",
+    "title": "Magnum Supermarket",
+    "amount": 18850,
+    "date": "2026-10-29",
+    "comment": "Fruits and snacks"
+  },
+  {
+    "id": 166,
+    "category": "Health",
+    "title": "Pharmacy",
+    "amount": 7200,
+    "date": "2026-10-30",
+    "comment": ""
+  },
+  {
+    "id": 167,
+    "category": "Education",
+    "title": "Bookstore",
+    "amount": 11100,
+    "date": "2026-10-31",
+    "comment": "Fiction novel"
+  },
+  {
+    "id": 168,
+    "category": "Entertainment",
+    "title": "Concert tickets",
+    "amount": 11250,
+    "date": "2026-11-02",
+    "comment": "Live show"
+  },
+  {
+    "id": 169,
+    "category": "Health",
+    "title": "Dentist",
+    "amount": 32400,
+    "date": "2026-11-05",
+    "comment": ""
+  },
+  {
+    "id": 170,
+    "category": "Health",
+    "title": "Dentist",
+    "amount": 20500,
+    "date": "2026-11-07",
+    "comment": ""
+  },
+  {
+    "id": 171,
+    "category": "Health",
+    "title": "Lab tests",
+    "amount": 13000,
+    "date": "2026-11-09",
+    "comment": "Annual check"
+  },
+  {
+    "id": 172,
+    "category": "Clothing",
+    "title": "Sneakers",
+    "amount": 37300,
+    "date": "2026-11-15",
+    "comment": "For running"
+  },
+  {
+    "id": 173,
+    "category": "Clothing",
+    "title": "Socks and accessories",
+    "amount": 4500,
+    "date": "2026-11-16",
+    "comment": ""
+  },
+  {
+    "id": 174,
+    "category": "Subscriptions",
+    "title": "Spotify",
+    "amount": 1300,
+    "date": "2026-11-18",
+    "comment": "Monthly renewal"
+  },
+  {
+    "id": 175,
+    "category": "Cafes & Restaurants",
+    "title": "Dinner out",
+    "amount": 20300,
+    "date": "2026-11-23",
+    "comment": "With friends"
+  },
+  {
+    "id": 176,
+    "category": "Transport",
+    "title": "Yandex Go",
+    "amount": 1950,
+    "date": "2026-11-24",
+    "comment": "Came home late"
+  },
+  {
+    "id": 177,
+    "category": "Transport",
+    "title": "Yandex Go",
+    "amount": 3200,
+    "date": "2026-11-25",
+    "comment": "To the office"
+  },
+  {
+    "id": 178,
+    "category": "Entertainment",
+    "title": "Movie tickets",
+    "amount": 5300,
+    "date": "2026-11-29",
+    "comment": "With popcorn"
+  },
+  {
+    "id": 179,
+    "category": "Transport",
+    "title": "Yandex Go",
+    "amount": 2450,
+    "date": "2026-11-29",
+    "comment": "In the rain"
+  },
+  {
+    "id": 180,
+    "category": "Clothing",
+    "title": "Jacket",
+    "amount": 28550,
+    "date": "2026-12-01",
+    "comment": ""
+  },
+  {
+    "id": 181,
+    "category": "Groceries",
+    "title": "SmallMart",
+    "amount": 4100,
+    "date": "2026-12-02",
+    "comment": "Quick stop"
+  },
+  {
+    "id": 182,
+    "category": "Transport",
+    "title": "Fuel",
+    "amount": 14750,
+    "date": "2026-12-05",
+    "comment": "Highway trip"
+  },
+  {
+    "id": 183,
+    "category": "Subscriptions",
+    "title": "Cloud storage",
+    "amount": 1850,
+    "date": "2026-12-05",
+    "comment": "1 TB plan"
+  },
+  {
+    "id": 184,
+    "category": "Education",
+    "title": "Language app",
+    "amount": 4250,
+    "date": "2026-12-08",
+    "comment": "Monthly plan"
+  },
+  {
+    "id": 185,
+    "category": "Subscriptions",
+    "title": "Streaming service",
+    "amount": 2550,
+    "date": "2026-12-08",
+    "comment": ""
+  },
+  {
+    "id": 186,
+    "category": "Education",
+    "title": "Bookstore",
+    "amount": 7750,
+    "date": "2026-12-09",
+    "comment": "Technical book"
+  },
+  {
+    "id": 187,
+    "category": "Cafes & Restaurants",
+    "title": "Business lunch",
+    "amount": 4100,
+    "date": "2026-12-09",
+    "comment": "Near office"
+  },
+  {
+    "id": 188,
+    "category": "Entertainment",
+    "title": "Movie tickets",
+    "amount": 5450,
+    "date": "2026-12-12",
+    "comment": "With popcorn"
+  },
+  {
+    "id": 189,
+    "category": "Home & Household",
+    "title": "Hardware store",
+    "amount": 10750,
+    "date": "2026-12-12",
+    "comment": "Small repairs"
+  },
+  {
+    "id": 190,
+    "category": "Home & Household",
+    "title": "Household chemicals",
+    "amount": 4300,
+    "date": "2026-12-13",
+    "comment": "Detergent and sponges"
+  },
+  {
+    "id": 191,
+    "category": "Entertainment",
+    "title": "Video game purchase",
+    "amount": 10900,
+    "date": "2026-12-13",
+    "comment": ""
+  },
+  {
+    "id": 192,
+    "category": "Subscriptions",
+    "title": "YouTube Premium",
+    "amount": 1850,
+    "date": "2026-12-14",
+    "comment": ""
+  },
+  {
+    "id": 193,
+    "category": "Cafes & Restaurants",
+    "title": "Business lunch",
+    "amount": 4850,
+    "date": "2026-12-18",
+    "comment": ""
+  },
+  {
+    "id": 194,
+    "category": "Clothing",
+    "title": "Sneakers",
+    "amount": 24500,
+    "date": "2026-12-20",
+    "comment": ""
+  },
+  {
+    "id": 195,
+    "category": "Entertainment",
+    "title": "Video game purchase",
+    "amount": 7800,
+    "date": "2026-12-22",
+    "comment": ""
+  },
+  {
+    "id": 196,
+    "category": "Health",
+    "title": "Lab tests",
+    "amount": 12650,
+    "date": "2026-12-23",
+    "comment": ""
+  },
+  {
+    "id": 197,
+    "category": "Subscriptions",
+    "title": "Streaming service",
+    "amount": 3700,
+    "date": "2026-12-23",
+    "comment": "Monthly subscription"
+  },
+  {
+    "id": 198,
+    "category": "Health",
+    "title": "Pharmacy",
+    "amount": 8200,
+    "date": "2026-12-24",
+    "comment": "Vitamins"
+  },
+  {
+    "id": 199,
+    "category": "Groceries",
+    "title": "Magnum Supermarket",
+    "amount": 15950,
+    "date": "2026-12-26",
+    "comment": "Weekly groceries"
+  },
+  {
+    "id": 200,
+    "category": "Home & Household",
+    "title": "Home internet",
+    "amount": 7300,
+    "date": "2026-12-26",
+    "comment": ""
+  }
 ]
