@@ -10,18 +10,17 @@ from .storage import (
     search_expenses_by_date_range,
 )
 
-
 # TODO
-def handle_show_expenses() -> None:
-    """Description"""
-    try:
-        expenses = get_all_expenses()
-    except DataFileError as e:
-        print(f"   {e}")
-        print("   Try to restore it from backup.\n")
-        return
+# def handle_show_expenses() -> None:
+#     """Description"""
+#     try:
+#         expenses = get_all_expenses()
+#     except DataFileError as e:
+#         print(f"   {e}")
+#         print("   Try to restore it from backup.\n")
+#         return
 
-    show_expenses(expenses)
+#     show_expenses(expenses)
 
 
 def show_expenses(expenses: list[dict], limit: int | None = None) -> None:
@@ -85,8 +84,9 @@ def show_expenses_sum(expenses: list[dict]) -> None:
     print(f"  Total sum: {sum}")
 
 
-def show_menu() -> None:
+def run_menu() -> None:
     """Displays a menu when the script starts."""
+
     while True:
         print("  0. Restore data file from backup.")
         print("  1. Get all expenses.")
@@ -102,35 +102,49 @@ def show_menu() -> None:
 
         choice = input().strip()
 
-        match choice:
-            case "0":
-                restore_data_from_backup()
-            case "1":
-                show_expenses(get_all_expenses())
-            case "2":
-                add_new_expense(get_expense_info_from_user())
-            case "3":
-                delete_expense_by_id(get_id_to_delete())
-            case "4":
-                show_expenses(search_expenses_by_category(get_category_name()))
-            case "5":
-                show_expenses(search_expenses_by_date(get_date_from_user()))
-            case "6":
-                show_expenses(search_expenses_by_date_range(get_date_range_from_user()))
-            case "7":
-                show_expenses_sum(get_all_expenses())
-            case "8":
-                show_expenses_sum(search_expenses_by_category(get_category_name()))
-            case "9":
-                show_expenses_sum(
-                    search_expenses_by_date_range(get_date_range_from_user())
-                )
-            case "q":
-                break
-            case _:
-                print("\n  Incorrect input.\n")
+        try:
+            match choice:
+                case "0":
+                    restore_data_from_backup()
+                case "1":
+                    show_expenses(get_all_expenses())
+                case "2":
+                    add_new_expense(get_expense_info_from_user())
+                case "3":
+                    delete_expense_by_id(get_id_to_delete())
+                case "4":
+                    show_expenses(search_expenses_by_category(get_category_name()))
+                case "5":
+                    show_expenses(search_expenses_by_date(get_date_from_user()))
+                case "6":
+                    show_expenses(
+                        search_expenses_by_date_range(get_date_range_from_user())
+                    )
+                case "7":
+                    show_expenses_sum(get_all_expenses())
+                case "8":
+                    show_expenses_sum(search_expenses_by_category(get_category_name()))
+                case "9":
+                    show_expenses_sum(
+                        search_expenses_by_date_range(get_date_range_from_user())
+                    )
+                case "q":
+                    break
+                case _:
+                    print("\n  Incorrect input.\n")
+
+        except DataFileError:
+            print("   Try to restore file from backup.\n")
+        except ValueError:
+            print("   Incorrect value.")
+        except KeyboardInterrupt:
+            print("   Exit script.")
 
 
 def main():
-    show_expenses(get_all_expenses(), limit=10)
-    show_menu()
+    try:
+        show_expenses(get_all_expenses(), limit=10)
+    except DataFileError as e:
+        print(f"\n   Warning: {e}")
+        print("   Try restoring the data file from a backup or fixing the error.\n")
+    run_menu()
