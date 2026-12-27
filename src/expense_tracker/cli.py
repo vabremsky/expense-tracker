@@ -1,7 +1,7 @@
 import sys
 from datetime import date
 
-from .service import calculate_sum
+from .service import calculate_sum, validate_decimal, validate_non_empty
 from .storage import (
     DataFileError,
     add_new_expense,
@@ -43,17 +43,18 @@ def show_expenses(items: list[dict], limit: int | None = None) -> None:
     print(f"   {len(expenses)} recent expenses shown.")
 
 
-# TODO
 def get_expense_info_from_user() -> dict:
     """Prompts expense details from user."""
     print("   Enter new expense details.\n")
     expense_id = get_next_id()
+    print(f"   Expense id: {expense_id}")
     expense_date = str(date.today())
+    print(f"   Expense date: {expense_date}")
     expense_category = get_category_name()
     expense_title = input("   Expense title: ").strip()
-    if not expense_title:
-        raise ValueError("Title must not be empty.")
+    validate_non_empty(expense_title)
     expense_amount = input("   Expense amount: ").strip().replace(",", ".")
+    validate_decimal(expense_amount)
     expense_comment = input("   Comment to expense: ").strip()
 
     return {
@@ -156,7 +157,7 @@ def run_menu() -> None:
         except DataFileError:
             print("   Try to restore file from backup.\n")
         except ValueError as e:
-            print("   Incorrect value.")
+            # print("   Incorrect value.")
             print(f"   {e}\n")
         except KeyboardInterrupt:
             print("\n\n   Exiting...\n")
