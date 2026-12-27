@@ -1,4 +1,5 @@
 import sys
+from datetime import date
 
 from .service import calculate_sum
 from .storage import (
@@ -6,6 +7,7 @@ from .storage import (
     add_new_expense,
     delete_expense_by_id,
     get_all_expenses,
+    get_next_id,
     restore_data_from_backup,
     search_expenses_by_category,
     search_expenses_by_date,
@@ -15,42 +17,57 @@ from .storage import (
 RECENT_RECORDS_LIMIT = 10
 
 
-def show_expenses(expenses: list[dict], limit: int | None = None) -> None:
+def show_expenses(items: list[dict], limit: int | None = None) -> None:
     """Show expenses, optionally limited to the most recent records.
     Args:
         expenses: List of expense dictionaries to show.
         limit: Maximum number of recent records to show. Show all if None.
     """
-
-    if len(expenses) == 0:
+    if len(items) == 0:
         print("   You do not have any expenses yet.")
         print("   Add a new expense.\n")
         return
 
-    # if limit is not None:
-    #     expenses = expenses[-limit:]
-
-    expenses = expenses[-limit:] if limit is not None else expenses[:]
+    expenses = items[-limit:] if limit is not None else items[:]
 
     for expense in expenses:
         print(f"   Expense id: {expense['id']}")
+        print(f"   Expense date: {expense['date']}")
         print(f"   Expense category: {expense['category']}")
         print(f"   Expense title: {expense['title']}")
         print(f"   Expense amonut: {expense['amount']}")
-        print(f"   Expense date: {expense['date']}")
         print(f"   Expense comment: {expense['comment']}")
         print()
+
+    print(f"   {len(items)} expenses found.")
+    print(f"   {len(expenses)} recent expenses shown.")
 
 
 # TODO
 def get_expense_info_from_user() -> dict:
-    """Description"""
-    return {}
+    """Prompts expense details from user."""
+    print("   Enter new expense details.\n")
+    expense_id = get_next_id()
+    expense_date = str(date.today())
+    expense_category = get_category_name()
+    expense_title = input("   Expense title: ").strip()
+    if not expense_title:
+        raise ValueError("Title must not be empty.")
+    expense_amount = input("   Expense amount: ").strip().replace(",", ".")
+    expense_comment = input("   Comment to expense: ").strip()
+
+    return {
+        "id": expense_id,
+        "category": expense_category,
+        "title": expense_title,
+        "amount": expense_amount,
+        "date": expense_date,
+        "comment": expense_comment,
+    }
 
 
-# TODO
 def get_id_to_delete() -> int:
-    """Prompts the user for the expense id."""
+    """Prompts the user for the id to delete expense."""
     id = int(input("   Enter expense id to delete: ").strip())
     if id < 1:
         raise ValueError("ID must be an integer greater than or equal to 1.")
@@ -70,10 +87,14 @@ def get_date_from_user() -> str:
     return ""
 
 
-# TODO
+# TODO: validate category name
 def get_category_name() -> str:
-    """Prompts the user category name."""
-    return input("   Enter expense category name: ").strip()
+    """Prompts the user for category name."""
+    category_name = input("   Expense category name: ").strip()
+    if not category_name:
+        raise ValueError("Category name must not be empty.")
+
+    return category_name
 
 
 # TODO
@@ -88,7 +109,7 @@ def run_menu() -> None:
 
     while True:
         print()
-        print("  0. Restore data file from backup.")
+        print("  0. Restore data file from backup.")  # TODO
         print("  1. Get all expenses.")
         print("  2. Add new expense.")
         print("  3. Delete expense by id.")
@@ -138,7 +159,7 @@ def run_menu() -> None:
             print("   Incorrect value.")
             print(f"   {e}\n")
         except KeyboardInterrupt:
-            print("   Exiting...\n")
+            print("\n\n   Exiting...\n")
             sys.exit()
 
 
