@@ -13,7 +13,6 @@ def restore_data_from_backup():
     print("   Choose backup file to restore.\n")
 
 
-# TODO
 def load_data_file(path: Path) -> list[dict]:
     """Loads expenses list from json file.
     Args:
@@ -34,8 +33,21 @@ def load_data_file(path: Path) -> list[dict]:
 
 
 # TODO
+def save_to_data_file(path: Path, expenses: list[dict]) -> None:
+    """Description"""
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(expenses, f, indent=2, ensure_ascii=False, default=str)
+
+
+# TODO
+def backup_data(expenses: list[dict]) -> None:
+    """Description"""
+    print("   Backup data.")
+
+
+# TODO
 def get_all_expenses() -> list[dict]:
-    """Return all saved expenses."""
+    """Returns all saved expenses."""
     return load_data_file(Path(DATA_FILE))
 
 
@@ -45,9 +57,13 @@ def get_next_id() -> int:
     return 1 if len(data) == 0 else data[-1]["id"] + 1
 
 
-# TODO
 def add_new_expense(expense: dict) -> None:
-    """Description"""
+    """Adds a new expense to a data file."""
+    expenses = load_data_file(Path(DATA_FILE))
+    expenses.append(expense)
+    backup_data(expenses)
+    save_to_data_file(Path(DATA_FILE), expenses)
+    print("\n   New expense added to the data file.\n")
 
 
 # TODO
