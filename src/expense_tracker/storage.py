@@ -1,4 +1,5 @@
 import json
+from datetime import date
 from pathlib import Path
 
 DATA_FILE = "./data/expenses.json"
@@ -45,7 +46,6 @@ def backup_data(expenses: list[dict]) -> None:
     print("   Backup data.")
 
 
-# TODO
 def get_all_expenses() -> list[dict]:
     """Returns all saved expenses."""
     return load_data_file(Path(DATA_FILE))
@@ -66,15 +66,20 @@ def add_new_expense(expense: dict) -> None:
     print("\n   New expense added to the data file.\n")
 
 
-# TODO
 def delete_expense_by_id(id: int) -> None:
-    """Description"""
+    """Deletes expense by expense id."""
+    expenses = load_data_file(Path(DATA_FILE))
+    expenses = [expense for expense in expenses if expense["id"] != id]
+    backup_data(expenses)
+    save_to_data_file(Path(DATA_FILE), expenses)
+    print(f"\n   Expense with id: {id} deleted.")
 
 
-# TODO
 def search_expenses_by_category(category: str) -> list[dict]:
-    """Description"""
-    return []
+    """Searches expense by category name in the data file."""
+    expenses = load_data_file(Path(DATA_FILE))
+    expenses = [expense for expense in expenses if expense["category"] == category]
+    return expenses
 
 
 # TODO
@@ -83,7 +88,10 @@ def search_expenses_by_date_range(dates: tuple[str, str]) -> list[dict]:
     return []
 
 
-# TODO
-def search_expenses_by_date(date: str) -> list[dict]:
-    """Description"""
-    return []
+def search_expenses_by_date(date: date) -> list[dict]:
+    """Search expenses by date."""
+    expenses = load_data_file(Path(DATA_FILE))
+    expenses = [expense for expense in expenses if expense["date"] == str(date)]
+    if not expenses:
+        print("   No records for this date.")
+    return expenses
