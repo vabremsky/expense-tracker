@@ -30,9 +30,6 @@ def show_expenses(items: list[dict], limit: int | None = None) -> None:
         limit: Maximum number of recent records to show. Show all if None.
     """
     if len(items) == 0:
-        # print("   You do not have any expenses yet.")
-        # print("   Add a new expense.\n")
-        
         return
 
     expenses = items[-limit:] if limit is not None else items[:]
@@ -51,7 +48,7 @@ def show_expenses(items: list[dict], limit: int | None = None) -> None:
 
 
 def get_expense_info_from_user() -> dict:
-    """Prompts expense details from user."""
+    """Prompt expense details from user."""
     print("   Enter new expense details.\n")
     expense_id = get_next_id()
     print(f"   Expense id: {expense_id}")
@@ -75,7 +72,7 @@ def get_expense_info_from_user() -> dict:
 
 
 def get_id_to_delete() -> int:
-    """Prompts the user for the id to delete expense."""
+    """Prompt the user for the id to delete expense."""
     id = int(input("   Enter expense id to delete: ").strip())
     if id < 1:
         raise ValueError("ID must be an integer greater than or equal to 1.")
@@ -84,21 +81,26 @@ def get_id_to_delete() -> int:
 
 
 # TODO
-def get_date_range_from_user() -> tuple[str, str]:
-    """Description"""
-    return ("", "")
+def get_date_range_from_user() -> tuple[date, date]:
+    """Prompt the user for two dates."""
+    first_date = input("   Enter first date: ").strip()
+    first_date = validate_date(first_date)
+    second_date = input("   Enter second date: ").strip()
+    second_date = validate_date(second_date)
+    if second_date <= first_date:
+        raise ValueError("Second date must be greater than first date.")
+    return (first_date, second_date)
 
 
-# TODO
 def get_date_from_user() -> date:
-    """Prompts the user for date."""
+    """Prompt the user for date."""
     user_input = input("   Enter a date in YYYY-MM-DD format: ").strip()
     return validate_date(user_input)
 
 
 # TODO: validate category name
 def get_category_name() -> str:
-    """Prompts the user for category name."""
+    """Prompt the user for category name."""
     category_name = input("   Expense category name: ").strip()
     if not category_name:
         raise ValueError("Category name must not be empty.")

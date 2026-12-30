@@ -29,7 +29,6 @@ def validate_decimal(value: str) -> None:
             raise ValueError("Amount must be a number greater than 0.")
 
 
-# TODO
 def validate_date(value: str) -> date:
     """Validate date format: YYYY-MM-DD."""
     try:

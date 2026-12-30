@@ -83,9 +83,16 @@ def search_expenses_by_category(category: str) -> list[dict]:
 
 
 # TODO
-def search_expenses_by_date_range(dates: tuple[str, str]) -> list[dict]:
+def search_expenses_by_date_range(dates: tuple[date, date]) -> list[dict]:
     """Description"""
-    return []
+    expenses = load_data_file(Path(DATA_FILE))
+    expenses = [
+        expense
+        for expense in expenses
+        if date.fromisoformat(expense["date"]) >= dates[0]
+        and date.fromisoformat(expense["date"]) <= dates[1]
+    ]
+    return expenses
 
 
 def search_expenses_by_date(date: date) -> list[dict]:
