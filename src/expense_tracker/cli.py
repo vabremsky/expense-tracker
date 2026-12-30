@@ -1,7 +1,13 @@
 import sys
 from datetime import date
 
-from .service import calculate_sum, validate_decimal, validate_non_empty
+from .service import (
+    calculate_sum,
+    get_today_date,
+    validate_date,
+    validate_decimal,
+    validate_non_empty,
+)
 from .storage import (
     DataFileError,
     add_new_expense,
@@ -24,8 +30,9 @@ def show_expenses(items: list[dict], limit: int | None = None) -> None:
         limit: Maximum number of recent records to show. Show all if None.
     """
     if len(items) == 0:
-        print("   You do not have any expenses yet.")
-        print("   Add a new expense.\n")
+        # print("   You do not have any expenses yet.")
+        # print("   Add a new expense.\n")
+        
         return
 
     expenses = items[-limit:] if limit is not None else items[:]
@@ -48,7 +55,7 @@ def get_expense_info_from_user() -> dict:
     print("   Enter new expense details.\n")
     expense_id = get_next_id()
     print(f"   Expense id: {expense_id}")
-    expense_date = str(date.today())
+    expense_date = str(get_today_date())
     print(f"   Expense date: {expense_date}")
     expense_category = get_category_name()
     expense_title = input("   Expense title: ").strip()
@@ -83,9 +90,10 @@ def get_date_range_from_user() -> tuple[str, str]:
 
 
 # TODO
-def get_date_from_user() -> str:
-    """Description"""
-    return ""
+def get_date_from_user() -> date:
+    """Prompts the user for date."""
+    user_input = input("   Enter a date in YYYY-MM-DD format: ").strip()
+    return validate_date(user_input)
 
 
 # TODO: validate category name
