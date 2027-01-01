@@ -2,6 +2,7 @@ import json
 import os
 from datetime import date, datetime
 from pathlib import Path
+from shutil import copy2
 
 DATA_FILE = "./data/expenses.json"
 BACKUP_DIR = "./data/backup/"
@@ -21,22 +22,22 @@ def backup_data(expenses: list[dict]) -> None:
     stump = datetime.now().strftime("%Y%m%d_%H%M%S")
     file_name = f"{Path(BACKUP_DIR) / stump}.json"
 
-    expenses = load_data_file(Path(DATA_FILE))
-
     with open(file_name, "w", encoding="utf-8") as f:
         json.dump(expenses, f, indent=2, ensure_ascii=False, default=str)
         f.flush()
         os.fsync(f.fileno())
+
+    copy2(Path(file_name), Path(DATA_FILE))
 
     backups = sorted((Path(BACKUP_DIR).glob("*.json")), reverse=True)
 
     for file in backups[BACKUP_LIMIT:]:
         file.unlink()
 
+
 # TODO
 def restore_data_from_backup():
     """Description"""
-    
 
 
 def load_data_file(path: Path) -> list[dict]:
@@ -79,7 +80,7 @@ def add_new_expense(expense: dict) -> None:
     """Adds a new expense to a data file."""
     expenses = load_data_file(Path(DATA_FILE))
     expenses.append(expense)
-    # backup_data(expenses)
+    backup_data(expenses)
     save_to_data_file(Path(DATA_FILE), expenses)
     print("\n   New expense added to the data file.\n")
 
@@ -88,7 +89,7 @@ def delete_expense_by_id(id: int) -> None:
     """Deletes expense by expense id."""
     expenses = load_data_file(Path(DATA_FILE))
     expenses = [expense for expense in expenses if expense["id"] != id]
-    # backup_data(expenses)
+    backup_data(expenses)
     save_to_data_file(Path(DATA_FILE), expenses)
     print(f"\n   Expense with id: {id} deleted.")
 

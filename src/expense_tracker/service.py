@@ -2,7 +2,6 @@ from datetime import date
 from decimal import Decimal, InvalidOperation
 
 
-# TODO
 def get_today_date():
     return str(date.today())
 
