@@ -13,7 +13,6 @@ class DataFileError(Exception):
     """Raised when reading, writing a data file fails."""
 
 
-# TODO
 def backup_data(expenses: list[dict]) -> None:
     """Backup data file before editing."""
     if not Path.exists(Path(BACKUP_DIR)):
@@ -27,21 +26,28 @@ def backup_data(expenses: list[dict]) -> None:
         f.flush()
         os.fsync(f.fileno())
 
-    copy2(Path(file_name), Path(DATA_FILE))
-
     backups = sorted((Path(BACKUP_DIR).glob("*.json")), reverse=True)
 
     for file in backups[BACKUP_LIMIT:]:
         file.unlink()
 
 
-# TODO
-def restore_data_from_backup():
-    """Description"""
+def get_backups() -> list[str] | None:
+    """Return a list of available backup files."""
+    if not Path(BACKUP_DIR).exists():
+        return
+    return sorted(os.listdir(Path(BACKUP_DIR)), reverse=True)
+
+
+def restore_data_from_backup(file_name: str) -> None:
+    """Restore data file from backup file."""
+    if not file_name:
+        return
+    copy2(Path(f"{BACKUP_DIR}{file_name}"), Path(DATA_FILE))
 
 
 def load_data_file(path: Path) -> list[dict]:
-    """Loads expenses list from json file.
+    """Load expenses list from json file.
     Args:
         path: data file path
     Returns:
@@ -66,18 +72,18 @@ def save_to_data_file(path: Path, expenses: list[dict]) -> None:
 
 
 def get_all_expenses() -> list[dict]:
-    """Returns all saved expenses."""
+    """Return all saved expenses."""
     return load_data_file(Path(DATA_FILE))
 
 
 def get_next_id() -> int:
-    """Returns new id for the next expense."""
+    """Return new id for the next expense."""
     data = load_data_file(Path(DATA_FILE))
     return 1 if len(data) == 0 else data[-1]["id"] + 1
 
 
 def add_new_expense(expense: dict) -> None:
-    """Adds a new expense to a data file."""
+    """Add a new expense to a data file."""
     expenses = load_data_file(Path(DATA_FILE))
     expenses.append(expense)
     backup_data(expenses)
@@ -86,7 +92,7 @@ def add_new_expense(expense: dict) -> None:
 
 
 def delete_expense_by_id(id: int) -> None:
-    """Deletes expense by expense id."""
+    """Delete expense by expense id."""
     expenses = load_data_file(Path(DATA_FILE))
     expenses = [expense for expense in expenses if expense["id"] != id]
     backup_data(expenses)

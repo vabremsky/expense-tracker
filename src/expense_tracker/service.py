@@ -3,6 +3,7 @@ from decimal import Decimal, InvalidOperation
 
 
 def get_today_date():
+    """Return today date."""
     return str(date.today())
 
 
