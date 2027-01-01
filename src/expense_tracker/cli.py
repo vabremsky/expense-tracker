@@ -114,17 +114,21 @@ def show_expenses_sum(expenses: list[dict]) -> None:
     print(f"   Total sum: {sum}")
 
 
-def get_file_name_to_restore() -> str:
+def get_file_name_to_restore() -> str | None:
     """Prompt the user for a file name to restore."""
     backups = get_backups()
     if not backups:
         print("   No files to restore.\n")
-        return ""
+        return
     print("\n   Existing backup files:\n")
     for number, file_name in enumerate(backups, start=1):
         print(f"   {number}. {file_name}")
-    file_to_restore = int(input("\n   Select backup file: ").strip())
-    return backups[file_to_restore - 1]
+    choice = input("\n   Select backup file or 'q' to quit: ").strip()
+
+    if choice == "q" or int(choice) < 1 or int(choice) > (len(backups) - 1):
+        return
+
+    return backups[int(choice) - 1]
 
 
 def run_menu() -> None:
