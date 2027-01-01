@@ -1,17 +1,42 @@
 import json
-from datetime import date
+import os
+from datetime import date, datetime
 from pathlib import Path
 
 DATA_FILE = "./data/expenses.json"
+BACKUP_DIR = "./data/backup/"
+BACKUP_LIMIT = 5
 
 
 class DataFileError(Exception):
     """Raised when reading, writing a data file fails."""
 
 
+# TODO
+def backup_data(expenses: list[dict]) -> None:
+    """Backup data file before editing."""
+    if not Path.exists(Path(BACKUP_DIR)):
+        Path.mkdir(Path(BACKUP_DIR))
+
+    stump = datetime.now().strftime("%Y%m%d_%H%M%S")
+    file_name = f"{Path(BACKUP_DIR) / stump}.json"
+
+    expenses = load_data_file(Path(DATA_FILE))
+
+    with open(file_name, "w", encoding="utf-8") as f:
+        json.dump(expenses, f, indent=2, ensure_ascii=False, default=str)
+        f.flush()
+        os.fsync(f.fileno())
+
+    backups = sorted((Path(BACKUP_DIR).glob("*.json")), reverse=True)
+
+    for file in backups[BACKUP_LIMIT:]:
+        file.unlink()
+
+# TODO
 def restore_data_from_backup():
     """Description"""
-    print("   Choose backup file to restore.\n")
+    
 
 
 def load_data_file(path: Path) -> list[dict]:
@@ -33,17 +58,10 @@ def load_data_file(path: Path) -> list[dict]:
         raise DataFileError(f"Failed to read the file {path}: {e}.") from e
 
 
-# TODO
 def save_to_data_file(path: Path, expenses: list[dict]) -> None:
-    """Description"""
+    """Save expenses list to json file."""
     with open(path, "w", encoding="utf-8") as f:
         json.dump(expenses, f, indent=2, ensure_ascii=False, default=str)
-
-
-# TODO
-def backup_data(expenses: list[dict]) -> None:
-    """Description"""
-    print("   Backup data.")
 
 
 def get_all_expenses() -> list[dict]:
@@ -61,7 +79,7 @@ def add_new_expense(expense: dict) -> None:
     """Adds a new expense to a data file."""
     expenses = load_data_file(Path(DATA_FILE))
     expenses.append(expense)
-    backup_data(expenses)
+    # backup_data(expenses)
     save_to_data_file(Path(DATA_FILE), expenses)
     print("\n   New expense added to the data file.\n")
 
@@ -70,21 +88,20 @@ def delete_expense_by_id(id: int) -> None:
     """Deletes expense by expense id."""
     expenses = load_data_file(Path(DATA_FILE))
     expenses = [expense for expense in expenses if expense["id"] != id]
-    backup_data(expenses)
+    # backup_data(expenses)
     save_to_data_file(Path(DATA_FILE), expenses)
     print(f"\n   Expense with id: {id} deleted.")
 
 
 def search_expenses_by_category(category: str) -> list[dict]:
-    """Searches expense by category name in the data file."""
+    """Search expenses by category name in the data file."""
     expenses = load_data_file(Path(DATA_FILE))
     expenses = [expense for expense in expenses if expense["category"] == category]
     return expenses
 
 
-# TODO
 def search_expenses_by_date_range(dates: tuple[date, date]) -> list[dict]:
-    """Description"""
+    """Search expenses between two dates."""
     expenses = load_data_file(Path(DATA_FILE))
     expenses = [
         expense
