@@ -98,7 +98,6 @@ def get_date_from_user() -> date:
     return validate_date(user_input)
 
 
-# TODO: validate category name
 def get_category_name() -> str:
     """Prompt the user for category name."""
     category_name = input("   Expense category name: ").strip()
@@ -112,7 +111,7 @@ def get_category_name() -> str:
 def show_expenses_sum(expenses: list[dict]) -> None:
     """Description"""
     sum = calculate_sum(expenses)
-    print(f"  Total sum: {sum}")
+    print(f"   Total sum: {sum}")
 
 
 def run_menu() -> None:
@@ -120,7 +119,7 @@ def run_menu() -> None:
 
     while True:
         print()
-        print("  0. Restore data file from backup.")  # TODO
+        print("  0. Restore data from backup.")  # TODO
         print("  1. Get all expenses.")
         print("  2. Add new expense.")
         print("  3. Delete expense by id.")
@@ -167,7 +166,7 @@ def run_menu() -> None:
         except DataFileError:
             print("   Try to restore file from backup.\n")
         except ValueError as e:
-            # print("   Incorrect value.")
+            print("   Incorrect value.")
             print(f"   {e}\n")
         except KeyboardInterrupt:
             print("\n\n   Exiting...\n")
