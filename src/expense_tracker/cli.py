@@ -13,6 +13,7 @@ from .storage import (
     add_new_expense,
     delete_expense_by_id,
     get_all_expenses,
+    get_backups,
     get_next_id,
     restore_data_from_backup,
     search_expenses_by_category,
@@ -107,19 +108,31 @@ def get_category_name() -> str:
     return category_name
 
 
-# TODO
 def show_expenses_sum(expenses: list[dict]) -> None:
-    """Description"""
+    """Show expenses sum."""
     sum = calculate_sum(expenses)
     print(f"   Total sum: {sum}")
 
 
+def get_file_name_to_restore() -> str:
+    """Prompt the user for a file name to restore."""
+    backups = get_backups()
+    if not backups:
+        print("   No files to restore.\n")
+        return ""
+    print("\n   Existing backup files:\n")
+    for number, file_name in enumerate(backups, start=1):
+        print(f"   {number}. {file_name}")
+    file_to_restore = int(input("\n   Select backup file: ").strip())
+    return backups[file_to_restore - 1]
+
+
 def run_menu() -> None:
-    """Displays a menu when the script starts."""
+    """Display a menu when the script starts."""
 
     while True:
         print()
-        print("  0. Restore data from backup.")  # TODO
+        print("  0. Restore data from backup.")
         print("  1. Get all expenses.")
         print("  2. Add new expense.")
         print("  3. Delete expense by id.")
@@ -135,7 +148,7 @@ def run_menu() -> None:
             choice = input().strip()
             match choice:
                 case "0":
-                    restore_data_from_backup()
+                    restore_data_from_backup(get_file_name_to_restore())
                 case "1":
                     show_expenses(get_all_expenses())
                 case "2":
