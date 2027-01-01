@@ -39,7 +39,7 @@ def get_backups() -> list[str] | None:
     return sorted(os.listdir(Path(BACKUP_DIR)), reverse=True)
 
 
-def restore_data_from_backup(file_name: str) -> None:
+def restore_data_from_backup(file_name: str | None) -> None:
     """Restore data file from backup file."""
     if not file_name:
         return
